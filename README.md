@@ -1,29 +1,13 @@
-<p align="center">
-  <a href="https://overdrop.vercel.app">
-    <img src=".github/assets/banner.svg" alt="OVERDROP — Tactical Connect 4 turned all the way up" width="100%" />
-  </a>
-</p>
+# OVERDROP
 
-<p align="center">
-  <a href="https://overdrop.vercel.app"><img src="https://img.shields.io/badge/Play_Live-overdrop.vercel.app-F43F5E?style=flat-square&logo=vercel&logoColor=white" alt="Play Live" /></a>
-  <img src="https://img.shields.io/badge/Multiplayer-1v1_%7C_2v2_%7C_FFA-0F172A?style=flat-square" alt="Multiplayer Modes" />
-  <img src="https://img.shields.io/badge/Stack-Vanilla_JS_%2B_P2P-0F172A?style=flat-square&logo=javascript&logoColor=FBBF24" alt="JavaScript" />
-</p>
+[![Play Live](https://img.shields.io/badge/Play_Live-overdrop.vercel.app-E11D48?style=flat-square)](https://overdrop.vercel.app)
+![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-Static_P2P-18181B?style=flat-square)
 
-<p align="center">
-  <a href="#what-makes-it-harder">Mechanics</a> ·
-  <a href="#playing-with-friends">Online play</a> ·
-  <a href="#how-online-play-works">Architecture</a> ·
-  <a href="#local-development">Local dev</a> ·
-  <a href="#tests">Tests</a> ·
-  <a href="#controls">Controls</a>
-</p>
-
----
-
-Four in a row, turned all the way up. Play online with friends (**1v1**, **2v2 teams**, or **3 and 4 player free-for-all**), pass one screen around, or practice against a bot at [**overdrop.vercel.app**](https://overdrop.vercel.app).
+Four in a row, turned all the way up. Play online with friends (1v1, 2v2 teams, or 3 and 4 player free for all), pass one screen around, or practice against a bot at [**overdrop.vercel.app**](https://overdrop.vercel.app).
 
 No accounts, no server to run, no environment variables. It is a static site that deploys to Vercel as is.
+
+[Mechanics](#what-makes-it-harder) · [Playing with friends](#playing-with-friends) · [How online play works](#how-online-play-works) · [Local dev](#local-development) · [Controls](#controls)
 
 ## What makes it harder
 
